@@ -1,0 +1,8 @@
+{
+  "name": "staff-portal-discord-bot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "start": "tsx src/index.ts", "dev": "tsx watch src/index.ts" },
+  "dependencies": { "discord.js": "^14.22.1", "dotenv": "^16.4.7" },
+  "devDependencies": { "@types/node": "^22.18.0", "tsx": "^4.20.5", "typescript": "^5.9.2" }
+}
